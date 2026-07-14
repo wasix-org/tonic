@@ -42,20 +42,3 @@ uninlined_format_args = "deny"
 
 [workspace.lints.rustdoc]
 broken_intra_doc_links = "deny"
-
-[patch.crates-io]
-hyper = { git = "https://github.com/wasix-org/hyper.git", branch = "wasix-1.6.0" }
-hyper-util = { git = "https://github.com/wasix-org/hyper-util.git", branch = "wasix-0.1.16" }
-hyper-rustls = { git = "https://github.com/wasix-org/hyper-rustls.git", branch = "wasix-0.27.7" }
-h2 = { package = "h2", git = "https://github.com/wasix-org/h2.git", branch = "wasix-0.4.12" }
-tokio = { git = "https://github.com/wasix-org/tokio.git", branch = "wasix-1.47.0" }
-tokio-rustls = { git = "https://github.com/wasix-org/tokio-rustls.git", branch = "wasix-0.26.2" }
-socket2 = { git = "https://github.com/wasix-org/socket2.git", branch = "wasix-0.6.0" }
-socket2_0_5_5 = { package = "socket2", git = "https://github.com/wasix-org/socket2.git", branch = "v0.5.5" }
-rustls = { git = "https://github.com/wasix-org/rustls.git", branch = "wasix-0.23.31" }
-rustls-native-certs = { git = "https://github.com/wasix-org/rustls-native-certs.git", branch = "wasix-0.8.1" }
-tower = { git = "https://github.com/wasix-org/tower.git", branch = "wasix-0.5.2" }
-tower-layer = { git = "https://github.com/wasix-org/tower.git", branch = "wasix-0.5.2" }
-tower-service = { git = "https://github.com/wasix-org/tower.git", branch = "wasix-0.5.2" }
-getrandom = { git = "https://github.com/wasix-org/getrandom.git", branch = "wasix-0.3.3" }
-getrandom_0_2 = { package = "getrandom", git = "https://github.com/wasix-org/getrandom.git", branch = "wasix-0.2.15" }
